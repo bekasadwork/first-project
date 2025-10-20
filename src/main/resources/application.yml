@@ -1,0 +1,22 @@
+server:
+  port: ${FP_PORT:9090}
+  servlet:
+    context-path: /api
+
+
+spring:
+  application:
+    name: my-first-project
+  datasource:
+    url: jdbc:postgresql://localhost:${FP_POSTGRES_PORT:5432}/${FP_POSTGRES_DB:postgres}
+    username: ${FP_POSTGRES_USERNAME:postgres_bek}
+    password: ${FP_POSTGRES_PASSWORD:password}
+  data:
+    jdbc:
+      dialect: postgresql
+  jpa:
+    show-sql: true
+    generate-ddl: true
+    hibernate:
+      ddl-auto: update
+
